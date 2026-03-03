@@ -1,0 +1,11 @@
+<!-- show.html.erb -->
+<h2>Weather for <%= @forecast.city %></h2>
+
+<p>Current Temp: <%= @forecast.temperature %> °C</p>
+<p>High: <%= @forecast.high %> °C</p>
+<p>Low: <%= @forecast.low %> °C</p>
+<p>Condition: <%= @forecast.condition %></p>
+
+<% if @from_cache %>
+  <p><strong>Result pulled from cache</strong></p>
+<% end %>

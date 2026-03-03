@@ -1,0 +1,7 @@
+<!-- new.html.erb -->
+<h2>Enter Address</h2>
+
+<%= form_with url: forecasts_path, method: :post do |f| %>
+  <%= f.text_field :address, placeholder: "Enter address" %>
+  <%= f.submit "Get Forecast" %>
+<% end %>
